@@ -1,15 +1,15 @@
 window.LEAD_DATA = {
-  "generated_at": "2026-11-29 18:58 UTC",
+  "generated_at": "2026-11-30 23:47 UTC",
   "is_sample": false,
   "stats": {
-    "qualified": 22,
+    "qualified": 23,
     "high_priority": 0,
-    "reviewed_today": 6,
-    "rejected_total": 578
+    "reviewed_today": 8,
+    "rejected_total": 585
   },
   "pipeline": {
-    "Qualified": 22,
-    "REJECTED": 578,
+    "Qualified": 23,
+    "REJECTED": 585,
     "Researching": 47
   },
   "market_notes": [],
@@ -219,6 +219,58 @@ window.LEAD_DATA = {
           "points": 20,
           "max": 20,
           "rationale": "permit valued at $111,188"
+        }
+      }
+    },
+    {
+      "id": "lead_98b35caf31a0",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "QUALIFIED",
+      "stage_label": "Qualified",
+      "location": "5812 Shawood Dr, Raleigh",
+      "score": 85,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-11-30",
+      "signal_date": "1783619755",
+      "signal": "Wake County permit records show a 14x35 inground pool, outdoor kitchen with gas grill, 1130 sf patio, 6' wooden fence, auto cover permit ($230,000) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-028983-2026",
+        "permit_type": "Building",
+        "permit_valuation": 230000.0,
+        "year_built": 2025,
+        "heated_area_sqft": 4281.0,
+        "assessed_value": 1468477
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 25,
+          "max": 25,
+          "rationale": "owned about 16 months \u2014 a short hold"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 144 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $230,000"
         }
       }
     },
