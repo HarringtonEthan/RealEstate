@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08 22:08 UTC",
+  "generated_at": "2026-12-10 01:10 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 22,
-    "rejected_total": 623
+    "reviewed_today": 12,
+    "rejected_total": 630
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 623,
-    "Researching": 50
+    "REJECTED": 630,
+    "Researching": 55
   },
   "market_notes": [],
   "leads": [
@@ -3911,6 +3911,266 @@
           "points": 10,
           "max": 20,
           "rationale": "permit valued at $35,500"
+        }
+      }
+    },
+    {
+      "id": "lead_413fd3a4792a",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "129 Star St A, Raleigh",
+      "score": 60,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-10",
+      "signal_date": "1787679561",
+      "signal": "Wake County permit records show a Interior renovations -replace existing split system, All plumbing Fixtures and appliances and upgrad permit ($75,417) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-031508-2026",
+        "permit_type": "Building",
+        "permit_valuation": 75417.0,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 106 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $75,417"
+        }
+      }
+    },
+    {
+      "id": "lead_c2d46f3ba97e",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "125 Star St C, Raleigh",
+      "score": 60,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-10",
+      "signal_date": "1787679553",
+      "signal": "Wake County permit records show a Interior renovations Replace existing Split System, All Plumbing Fixtures and Appliances and up-grad permit ($75,417) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-031497-2026",
+        "permit_type": "Building",
+        "permit_valuation": 75417.0,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 106 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $75,417"
+        }
+      }
+    },
+    {
+      "id": "lead_1fcc57655fcf",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "4110 Arckelton Dr, Raleigh",
+      "score": 60,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-10",
+      "signal_date": "1787066563",
+      "signal": "Wake County permit records show a 2 Story Addition to Rear of Building permit ($178,045) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-031520-2026",
+        "permit_type": "Building",
+        "permit_valuation": 178045.2,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 113 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $178,045"
+        }
+      }
+    },
+    {
+      "id": "lead_dc4ea49612ee",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "127 Star St D, Raleigh",
+      "score": 60,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-10",
+      "signal_date": "1787679571",
+      "signal": "Wake County permit records show a Interior renovation replace existing split system, all plumbing fixtures and appliances and upgrade permit ($75,417) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-031506-2026",
+        "permit_type": "Building",
+        "permit_valuation": 75417.0,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 106 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $75,417"
+        }
+      }
+    },
+    {
+      "id": "lead_e76fd5ccb467",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "5129 Pinehall Wynd, Raleigh",
+      "score": 55,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-10",
+      "signal_date": "1785184693",
+      "signal": "Wake County permit records show a Repair Work\n\n* Repair electrical junction box and subsequent electrical wire affected by localized f permit ($42,499) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-032029-2026",
+        "permit_type": "Building",
+        "permit_valuation": 42498.59,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 135 days ago"
+        },
+        "permit_value": {
+          "points": 15,
+          "max": 20,
+          "rationale": "permit valued at $42,499"
         }
       }
     },
