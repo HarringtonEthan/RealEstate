@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11 03:58 UTC",
+  "generated_at": "2026-12-12 03:48 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 0,
-    "rejected_total": 630
+    "reviewed_today": 1,
+    "rejected_total": 631
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 630,
+    "REJECTED": 631,
     "Researching": 55
   },
   "market_notes": [],
