@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13 02:27 UTC",
+  "generated_at": "2026-12-14 02:13 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 4,
-    "rejected_total": 635
+    "reviewed_today": 9,
+    "rejected_total": 641
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 635,
-    "Researching": 55
+    "REJECTED": 641,
+    "Researching": 58
   },
   "market_notes": [],
   "leads": [
@@ -2147,6 +2147,58 @@
       }
     },
     {
+      "id": "lead_b1906ecfa0a6",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "3313 Roller Mill Ct, Raleigh",
+      "score": 72,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-14",
+      "signal_date": "1784820211",
+      "signal": "Wake County permit records show a Build a continuous foundation under the existing screened porch and convert it to conditioned living permit ($76,315) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-030933-2026",
+        "permit_type": "Building",
+        "permit_valuation": 76315.4,
+        "year_built": 2014,
+        "heated_area_sqft": 4208.0,
+        "assessed_value": 1233368
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 12,
+          "max": 25,
+          "rationale": "owned about 3.1 years"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 143 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $76,315"
+        }
+      }
+    },
+    {
       "id": "lead_e54202b6acf2",
       "sample": false,
       "author": null,
@@ -3239,6 +3291,58 @@
       }
     },
     {
+      "id": "lead_cc30f8e4173b",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "5343 Landguard Dr, Raleigh",
+      "score": 67,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-14",
+      "signal_date": "1784816181",
+      "signal": "Wake County permit records show a Replace existing deck with new sunroom with same footprint.  Existing staircase is to remain. The ne permit ($45,925) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-032293-2026",
+        "permit_type": "Building",
+        "permit_valuation": 45924.78,
+        "year_built": 2012,
+        "heated_area_sqft": 2617.0,
+        "assessed_value": 758855
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 12,
+          "max": 25,
+          "rationale": "owned about 1.6 years"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 143 days ago"
+        },
+        "permit_value": {
+          "points": 15,
+          "max": 20,
+          "rationale": "permit valued at $45,925"
+        }
+      }
+    },
+    {
       "id": "lead_1de81482ce83",
       "sample": false,
       "author": null,
@@ -3443,6 +3547,58 @@
           "points": 15,
           "max": 20,
           "rationale": "permit valued at $43,320"
+        }
+      }
+    },
+    {
+      "id": "lead_e8997807b79c",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "5330 Collingswood Dr, Raleigh",
+      "score": 62,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-14",
+      "signal_date": "1783994168",
+      "signal": "Wake County permit records show a Structural floor framing repairs per engineer permit ($17,175) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-031843-2026",
+        "permit_type": "Building",
+        "permit_valuation": 17175.0,
+        "year_built": 2019,
+        "heated_area_sqft": 4396.0,
+        "assessed_value": 1515327
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 12,
+          "max": 25,
+          "rationale": "owned about 6.8 years"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 153 days ago"
+        },
+        "permit_value": {
+          "points": 10,
+          "max": 20,
+          "rationale": "permit valued at $17,175"
         }
       }
     },
