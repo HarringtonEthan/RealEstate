@@ -1,16 +1,16 @@
 window.LEAD_DATA = {
-  "generated_at": "2026-12-15 08:05 UTC",
+  "generated_at": "2026-12-16 04:53 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 2,
-    "rejected_total": 643
+    "reviewed_today": 4,
+    "rejected_total": 645
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 643,
-    "Researching": 58
+    "REJECTED": 645,
+    "Researching": 60
   },
   "market_notes": [],
   "leads": [
@@ -3547,6 +3547,110 @@ window.LEAD_DATA = {
           "points": 15,
           "max": 20,
           "rationale": "permit valued at $43,320"
+        }
+      }
+    },
+    {
+      "id": "lead_2b64b0d1eafc",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "5825 North Hills Dr, Raleigh",
+      "score": 65,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-16",
+      "signal_date": "1790180687",
+      "signal": "Wake County permit records show a Townhomes, 4 units, Lots 19-22, 3 stories-basement not a story above grade plane per definitions 201 permit ($524,461) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-032665-2026",
+        "permit_type": "Building",
+        "permit_valuation": 524460.8,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 10,
+          "max": 20,
+          "rationale": "renovation permit closed about 84 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $524,461"
+        }
+      }
+    },
+    {
+      "id": "lead_afc39bcaf6d7",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "5823 North Hills Dr, Raleigh",
+      "score": 65,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-16",
+      "signal_date": "1790180678",
+      "signal": "Wake County permit records show a Townhomes, 4 units, Lots 19-22, 3 stories-basement not a story above grade plane per definitions 201 permit ($524,461) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-032666-2026",
+        "permit_type": "Building",
+        "permit_valuation": 524460.8,
+        "year_built": null,
+        "heated_area_sqft": null,
+        "assessed_value": null
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 0,
+          "max": 25,
+          "rationale": "ownership length unknown"
+        },
+        "permit_recency": {
+          "points": 10,
+          "max": 20,
+          "rationale": "renovation permit closed about 84 days ago"
+        },
+        "permit_value": {
+          "points": 20,
+          "max": 20,
+          "rationale": "permit valued at $524,461"
         }
       }
     },
