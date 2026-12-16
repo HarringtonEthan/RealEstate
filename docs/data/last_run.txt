@@ -1,7 +1,7 @@
-Run started 2026-12-16 04:53 UTC
+Run started 2026-12-16 20:04 UTC
 [skipped] Reddit source is off (config.ENABLE_REDDIT_SOURCE = False)
 [1/4] Scanning Wake County / Raleigh public records (free — no AI calls)…
-      2 property signal(s) found
+      0 property signal(s) found
 [2/4] Reading your MLS export (free — no AI calls)…
       warning: No MLS export files found in /home/runner/work/RealEstate/RealEstate/mls_exports — drop a CSV there (see mls_export_template.csv for the expected shape).
       0 expired/withdrawn listing lead(s) found
