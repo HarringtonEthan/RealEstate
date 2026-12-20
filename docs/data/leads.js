@@ -1,16 +1,16 @@
 window.LEAD_DATA = {
-  "generated_at": "2026-12-19 15:38 UTC",
+  "generated_at": "2026-12-20 15:54 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 0,
-    "rejected_total": 646
+    "reviewed_today": 2,
+    "rejected_total": 647
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 646,
-    "Researching": 62
+    "REJECTED": 647,
+    "Researching": 63
   },
   "market_notes": [],
   "leads": [
@@ -1571,6 +1571,58 @@ window.LEAD_DATA = {
           "points": 20,
           "max": 20,
           "rationale": "permit valued at $211,257"
+        }
+      }
+    },
+    {
+      "id": "lead_6ae57a22eec6",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "21 1/2 Shepherd St, Raleigh",
+      "score": 75,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-20",
+      "signal_date": "1784222954",
+      "signal": "Wake County permit records show a Kitchen change out and bathroom change out. Non load bearing wall to be removed Sink and dishwasher permit ($17,337) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-032478-2026",
+        "permit_type": "Building",
+        "permit_valuation": 17337.0,
+        "year_built": 1939,
+        "heated_area_sqft": 2384.0,
+        "assessed_value": 648313
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 25,
+          "max": 25,
+          "rationale": "owned about 9 months \u2014 a short hold"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 157 days ago"
+        },
+        "permit_value": {
+          "points": 10,
+          "max": 20,
+          "rationale": "permit valued at $17,337"
         }
       }
     },
