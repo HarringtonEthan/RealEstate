@@ -1,15 +1,15 @@
 window.LEAD_DATA = {
-  "generated_at": "2026-12-22 19:08 UTC",
+  "generated_at": "2026-12-23 17:40 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 7,
-    "rejected_total": 651
+    "reviewed_today": 3,
+    "rejected_total": 654
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 651,
+    "REJECTED": 654,
     "Researching": 70
   },
   "market_notes": [],
