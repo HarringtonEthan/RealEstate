@@ -1,5 +1,5 @@
 window.LEAD_DATA = {
-  "generated_at": "2026-12-25 17:26 UTC",
+  "generated_at": "2026-12-26 16:43 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
