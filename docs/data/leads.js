@@ -1,16 +1,16 @@
 window.LEAD_DATA = {
-  "generated_at": "2026-12-26 16:43 UTC",
+  "generated_at": "2026-12-27 17:10 UTC",
   "is_sample": false,
   "stats": {
     "qualified": 28,
     "high_priority": 0,
-    "reviewed_today": 0,
-    "rejected_total": 660
+    "reviewed_today": 7,
+    "rejected_total": 666
   },
   "pipeline": {
     "Qualified": 28,
-    "REJECTED": 660,
-    "Researching": 71
+    "REJECTED": 666,
+    "Researching": 72
   },
   "market_notes": [],
   "leads": [
@@ -1571,6 +1571,58 @@ window.LEAD_DATA = {
           "points": 20,
           "max": 20,
           "rationale": "permit valued at $211,257"
+        }
+      }
+    },
+    {
+      "id": "lead_e1a716877ad1",
+      "sample": false,
+      "author": null,
+      "type": "renovation_watch",
+      "type_label": "Renovation watch",
+      "stage": "RESEARCHING",
+      "stage_label": "Researching",
+      "location": "2209 Quartz Ct, Raleigh",
+      "score": 75,
+      "confidence": "medium",
+      "verification": "verified",
+      "discovered": "2026-12-27",
+      "signal_date": "1784306856",
+      "signal": "Wake County permit records show a Added a wall in the basement to convert to a bedroom permit ($15,410) closed at this property; the owner's mailing address is different from the property, suggesting an investor or rental owner.",
+      "why": "A real, recent renovation on a home the owner doesn't appear to live in is a classic pattern that precedes a sale or a rental turnover \u2014 worth a look before it's listed.",
+      "next_action": "Check whether this address is already listed or recently sold. If not, this is a candidate to bring to a buyer client (a freshly renovated home that may hit the market soon) or an owner worth reaching out to about future listing representation. This is a pattern from public records, not a confirmed intent to sell \u2014 verify independently before acting on it.",
+      "source": "Wake County / Raleigh public permit & tax records",
+      "source_url": null,
+      "timeframe": "",
+      "budget": "",
+      "property_info": {
+        "permit_number": "BLDR-033744-2026",
+        "permit_type": "Building",
+        "permit_valuation": 15410.0,
+        "year_built": 1988,
+        "heated_area_sqft": 1344.0,
+        "assessed_value": 208702
+      },
+      "score_breakdown": {
+        "absentee_owner": {
+          "points": 35,
+          "max": 35,
+          "rationale": "owner's mailing address differs from the property \u2014 likely an investor or rental owner"
+        },
+        "ownership_tenure": {
+          "points": 25,
+          "max": 25,
+          "rationale": "owned about 3 months \u2014 a short hold"
+        },
+        "permit_recency": {
+          "points": 5,
+          "max": 20,
+          "rationale": "renovation permit closed about 163 days ago"
+        },
+        "permit_value": {
+          "points": 10,
+          "max": 20,
+          "rationale": "permit valued at $15,410"
         }
       }
     },
